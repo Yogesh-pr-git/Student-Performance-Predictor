@@ -70,66 +70,13 @@ The model uses the following six input features:
 
 **Target Variable:** `performance_category`
 
-## 📁 Project Structure
-
-```text
-Student-Performance-Predictor/
-│
-├── model.py
-├── app.py
-├── performance_model.keras
-├── performance_classes.json
-├── month_3_ann_student_performance_dataset_15000.csv
-│
-├── templates/
-│   └── index.html
-│
-├── static/
-│   ├── style.css
-│   └── script.js
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/USERNAME/Student-Performance-Predictor.git
-```
-
-### 2. Open Project Directory
-
-```bash
-cd Student-Performance-Predictor
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Train the Model (Optional)
-
-If you want to retrain the ANN model:
-
-```bash
-python model.py
-```
-
-Make sure the dataset CSV file is available in the project directory.
-
-### 5. Run the Application
+### How to Run Application
 
 ```bash
 python app.py
 ```
 
-### 6. Open in Browser
+### Open in Browser
 
 ```text
 http://127.0.0.1:5000
