@@ -108,7 +108,7 @@ The main objective of this project is to explore how Artificial Intelligence and
 
 ## 👨‍💻 Developer
 
-**Yogesh Koushik**
+**Yogesh Kaushik**
 
 B.Tech Computer Science and Engineering Student
 
