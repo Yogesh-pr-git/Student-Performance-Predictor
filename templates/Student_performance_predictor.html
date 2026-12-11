@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Performance Predictor</h2>
+        <form id="predictionForm">
+            <div class="form-group">
+                <label>Attendance Percentage (0-100):</label>
+                <input type="number" step="any" name="attendance_pct" required min="0" max="100" value="85">
+            </div>
+            <div class="form-group">
+                <label>Study Hours Per Week:</label>
+                <input type="number" step="any" name="study_hours_per_week" required min="0" value="15">
+            </div>
+            <div class="form-group">
+                <label>Previous Score:</label>
+                <input type="number" step="any" name="previous_score" required min="0" max="100" value="75">
+            </div>
+            <div class="form-group">
+                <label>Assignment Completion Percentage (0-100):</label>
+                <input type="number" step="any" name="assignment_completion_pct" required min="0" max="100" value="90">
+            </div>
+            <div class="form-group">
+                <label>Internal Assessment Score:</label>
+                <input type="number" step="any" name="internal_assessment_score" required min="0" max="100" value="80">
+            </div>
+            <div class="form-group">
+                <label>Participation Score (0-10):</label>
+                <input type="number" step="any" name="participation_score" required min="0" max="10" value="8">
+            </div>
+            <button type="submit">Predict Performance</button>
+        </form>
+        <div id="resultDiv" class="result"></div>
+    </div>
+   <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
